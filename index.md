@@ -1,2 +1,2 @@
 text
-[main page](second.md)
+[second.md](second.md)
