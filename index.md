@@ -1,2 +1,2 @@
 text
-[second.md](./second.md)
+[main page](second.md)
