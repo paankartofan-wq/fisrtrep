@@ -1,2 +1,2 @@
 text
-[second.md](./second.md)
+[second.md](second.md)
